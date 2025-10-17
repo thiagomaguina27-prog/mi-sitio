@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luqea Bancom - Tu Banca Digital</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Luqea Bancom: tu banca digital ágil y segura. Envíos, pagos y créditos en línea.">
+  <meta name="keywords" content="Luqea Bancom, banca digital, billetera virtual, créditos, cuentas, pagos en línea">
+  <meta name="author" content="Luqea Bancom">
+
+  <!-- Fuente y CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="logo">
+      <img src="peru.png" alt="Logo de Luqea Bancom">
+      <h1>Luqea Bancom</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#simulador">Simulador</a></li>
+        <li><a href="#seguridad">Seguridad</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <!-- Sección inicio -->
+    <section id="inicio" class="banner">
+      <div class="banner-texto">
+        <h2>Banca ágil, digital y segura</h2>
+        <p>Bienvenido a Luqea Bancom, Tu mejor opción en billetera digital.</p>
+      </div>
+      <img src="dinero.png" alt="Ilustración de banca digital">
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="productos">
+      <h3>Nuestros productos</h3>
+      <div class="grid-productos">
+        <div class="card">
+          <img src="cuentas.png" alt="Cuenta digital">
+          <h4>Cuentas Digitales y Depositos</h4>
+          <p>Crea tu cuenta gratis y envia,cobra y paga.</p>
+        </div>
+        <div class="card">
+          <img src="creditos.png" alt="Crédito rápido">
+          <h4>Créditos Instantáneos</h4>
+          <p>Simula y solicita tu crédito de forma rápida y segura.</p>
+        </div>
+        <div class="card">
+          <img src="tarjeta inteligente.png" alt="Tarjeta inteligente">
+          <h4>Tarjetas Inteligentes</h4>
+          <p>Controla tus gastos y administra tus tarjetas desde la web.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador -->
+    <section id="simulador" class="simulador">
+      <h3>Simulador de Créditos</h3>
+      <p>Pronto podrás calcular tus cuotas y plazos desde aquí.</p>
+    </section>
+
+    <!-- Seguridad -->
+    <section id="seguridad" class="seguridad">
+      <h3>Seguridad</h3>
+      <p>Protegemos tu información con cifrado avanzado y autenticación en dos pasos.</p>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+      <h3>Contacto</h3>
+      <p>¿Tienes dudas o sugerencias? Escríbenos a <strong>soporte@luqeabancom.com</strong></p>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>&copy; 2025 Luqea Bancom. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    // Sombra al hacer scroll
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+</body>
+</html>
